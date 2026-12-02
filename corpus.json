@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/lobos/acts",
+ "path": "argentina/buenos-aires/lobos/acts",
+ "acts": 199,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Lobos (SIBOM)",
+ "name": "Lobos",
+ "code": "AR-B-LOBOS",
+ "language": "es",
+ "coverage": "199 acts, 199 dated versions from 2017-09-13 to 2026-11-05; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2017-09-13",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Boletín Oficial Municipal de Lobos (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
